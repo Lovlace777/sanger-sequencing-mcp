@@ -1,0 +1,4 @@
+# Versions used in the live Windows verification on 2026-10-20.
+mcp==1.27.0
+httpx==0.28.1
+cryptography==48.0.0
